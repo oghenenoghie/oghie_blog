@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39",
-    "@hookform/resolvers": "^3",
+    "@hookform/resolvers": "^5.9.2",
     "@portabletext/react": "^3",
     "@radix-ui/react-avatar": "^1",
     "@radix-ui/react-dialog": "^1",
@@ -21,25 +21,26 @@
     "@radix-ui/react-slot": "^1",
     "@radix-ui/react-tabs": "^1",
     "@radix-ui/react-toast": "^1",
+    "@sanity/client": "^8.18.0",
     "@sanity/image-url": "^1",
-    "@sanity/vision": "^3",
+    "@sanity/vision": "^6.28.2",
     "@supabase/ssr": "^0.5",
     "@supabase/supabase-js": "^2",
     "class-variance-authority": "^0.7",
     "clsx": "^2",
     "date-fns": "^3",
     "lucide-react": "^1.17.0",
-    "next": "16.2.9",
-    "next-sanity": "^9",
+    "next": "16.5.3",
+    "next-sanity": "^13.6.1",
     "radix-ui": "^1.5.0",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-hook-form": "^7",
     "resend": "^6.12.4",
-    "sanity": "^3",
-    "styled-components": "^6",
+    "sanity": "^6.28.2",
+    "styled-components": "^6.7.0",
     "tailwind-merge": "^3.6.0",
-    "zod": "^3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -48,7 +49,7 @@
     "@types/react-dom": "^19",
     "cross-env": "^7",
     "eslint": "^9",
-    "eslint-config-next": "16.2.9",
+    "eslint-config-next": "16.5.3",
     "playwright": "^1.61.1",
     "tailwindcss": "^4",
     "typescript": "^5"
@@ -56,5 +57,11 @@
   "allowScripts": {
     "sharp@0.34.5": true,
     "unrs-resolver@1.12.2": true
+  },
+  "overrides": {
+    "@vercel/frameworks": {
+      "js-yaml": "^3.15.2",
+      "smol-toml": "^1.8.1"
+    }
   }
 }
